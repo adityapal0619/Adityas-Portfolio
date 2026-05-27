@@ -1,4 +1,4 @@
-import { Mail, MessageCircle, Linkedin, Github, ArrowUpRight } from 'lucide-react';
+import { Mail, MessageCircle, Linkedin, Github, ArrowUpRight, Code } from 'lucide-react';
 import FadeIn from './FadeIn';
 
 interface ContactMethod {
@@ -12,26 +12,32 @@ const CONTACT_METHODS: ContactMethod[] = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'bhagabatabrahma0106@gmail.com',
-    href: 'mailto:bhagabatabrahma0106@gmail.com',
+    value: 'adityyadd2004@gmail.com',
+    href: 'mailto:adityyadd2004@gmail.com',
   },
   {
     icon: MessageCircle,
     label: 'Phone / WhatsApp',
-    value: '+91 63712 06662',
-    href: 'https://wa.me/916371206662',
+    value: '+91 90261 11374',
+    href: 'https://wa.me/919026111374',
   },
   {
     icon: Linkedin,
     label: 'LinkedIn',
-    value: 'in/bhagabata-brahma',
-    href: 'https://www.linkedin.com/in/bhagabata-brahma',
+    value: 'linkedin.com/in/aditya-pal',
+    href: 'https://linkedin.com/in/aditya-pal',
   },
   {
     icon: Github,
-    label: 'Location',
-    value: 'Whitefield, Bengaluru',
-    href: 'https://maps.google.com/?q=Whitefield,Bengaluru',
+    label: 'GitHub',
+    value: 'github.com/adityyadd2004',
+    href: 'https://github.com/adityyadd2004',
+  },
+  {
+    icon: Code,
+    label: 'HackerRank',
+    value: 'hackerrank.com/adityyadd2004',
+    href: 'https://hackerrank.com/adityyadd2004',
   },
 ];
 
@@ -61,7 +67,7 @@ const ContactSection = () => {
       </FadeIn>
 
       {/* Contact cards */}
-          <div className="mx-auto grid max-w-5xl grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 md:gap-6">
+      <div className="mx-auto grid max-w-5xl grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 md:gap-6">
         {CONTACT_METHODS.map((method, i) => {
           const Icon = method.icon;
           const isExternal = method.href.startsWith('http');
@@ -98,7 +104,7 @@ const ContactSection = () => {
                   </span>
                   <span
                     className="font-medium text-[#D7E2EA] break-all"
-                    style={{ fontSize: 'clamp(1rem, 1.8vw, 1.4rem)' }}
+                    style={{ fontSize: 'clamp(0.9rem, 1.6vw, 1.2rem)' }}
                   >
                     {method.value}
                   </span>
@@ -116,13 +122,13 @@ const ContactSection = () => {
             className="font-light uppercase tracking-widest text-[#D7E2EA]/50"
             style={{ fontSize: 'clamp(0.7rem, 1.1vw, 0.9rem)' }}
           >
-            © 2026 Bhagabata Brahma
+            © 2026 Aditya Pal
           </span>
           <span
             className="font-light uppercase tracking-widest text-[#D7E2EA]/50"
             style={{ fontSize: 'clamp(0.7rem, 1.1vw, 0.9rem)' }}
           >
-            Based in Bengaluru, Karnataka
+            Software Engineer · India
           </span>
         </div>
       </FadeIn>

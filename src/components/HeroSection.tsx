@@ -158,13 +158,13 @@ const HeroSection = () => {
                 className="font-black uppercase leading-[0.88] tracking-tight text-white"
                 style={{ fontSize: 'clamp(3rem, 12vw, 10.5rem)' }}
               >
-                Bhagabata<br />Brahma
+                Aditya<br />Pal
               </h1>
             </FadeIn>
 
             <FadeIn delay={0.85} y={20}>
               <p className="mt-5 md:mt-7 text-[10px] sm:text-xs md:text-sm font-medium uppercase tracking-[0.3em] text-white/75">
-                Data Analyst · Data Governance · SQL & Tableau
+                Software Engineer · Python · C++ · Go · Full-Stack
               </p>
             </FadeIn>
           </div>

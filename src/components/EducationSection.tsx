@@ -3,36 +3,51 @@ import FadeIn from './FadeIn';
 const EDUCATION = [
   {
     degree: 'B.Tech',
-    year: '2026',
-    institution: 'Satyasai Engineering College (SSEC)',
-    score: '80%',
+    year: '2023 – 2026',
+    institution: 'Vishveshwarya Group of Institutions — AKTU, India',
+    score: 'B.Tech',
   },
   {
-    degree: '+2 (CHSE)',
-    year: '2022',
-    institution: 'CHSE',
-    score: '77%',
+    degree: 'Diploma (CS)',
+    year: '2020 – 2023',
+    institution: 'Lloyd Institute of Engineering & Technology — BTEUP, India',
+    score: 'Diploma',
   },
 ];
 
 const EXPERIENCE = [
   {
-    role: 'Data Analyst Intern',
-    company: 'Data Gyan, Bangalore',
-    period: '23rd October 2024 – 27th February 2025',
+    role: 'Software Engineering Intern',
+    company: 'D365 Finance & Operations (F&O)',
+    period: 'Internship · 2024',
     responsibilities: [
-      'Communicated with clients to understand business requirements related to data.',
-      'Analyzed raw data, drew conclusions, and developed recommendations.',
-      'Wrote SQL scripts to manipulate data for data loads and extracts.',
-      'MS Excel: Gathered data into Excel sheets for each category from internal and external sources for cleaning and preparation before analysis.',
-      'MS SQL: Imported categorized data into the database server and transformed it into a consolidated master dataset using SQL queries.',
-      'Tableau: Developed appropriate visualizations for business optimization decisions.',
-      'Data Governance: Understanding frameworks, data ownership, data stewardship, and regulatory alignment.',
-      'Data Catalog Management: Metadata management, business glossary creation, and data lineage concepts.',
-      'Data Quality Using SQL: Writing SQL queries for validation checks, data profiling, reconciliation, and data cleansing.',
-      'Collibra (Training Completed): Hands-on knowledge of Data Governance workflows, data stewardship concepts, asset onboarding, policy management, and Data Catalog management.',
+      'Collaborated on AI-driven software design in D365 Finance & Operations (F&O), optimizing scalable systems, leading to a 15% performance boost.',
+      'Developed expertise in C++ coding, debugging, and deploying software solutions, reducing project timelines by 20%.',
+      'Designed and implemented Dynamic Scheduler, a job scheduling and task automation solution using Go, leveraging concurrency (goroutines) to optimize resource allocation, automate workflows, and handle real-time scheduling.',
+      'Integrated retry mechanisms with exponential backoff for failure handling, ensuring system reliability.',
+      'Implemented logging and monitoring with Prometheus and Grafana to track job execution and failures, along with alerting mechanisms for job failures and execution thresholds.',
     ],
-    tools: ['SQL', 'MS Excel', 'Tableau', 'Google Sheets', 'Collibra', 'GPT', 'PPT'],
+    tools: ['Python', 'C++', 'Go', 'Prometheus', 'Grafana', '.NET'],
+  },
+  {
+    role: 'Process Analyst',
+    company: 'Prowida India Pvt Ltd',
+    period: 'June 2024 – Sept 2024',
+    responsibilities: [
+      'Created and maintained accurate AI documentation, managing systems, and collaborating with technical teams.',
+      'Managed complex AI systems and optimized documentation workflows, reducing errors by 25% while enhancing AI product adoption.',
+    ],
+    tools: ['Python', 'Excel', 'Data Analysis Tools'],
+  },
+  {
+    role: 'Software Trainee',
+    company: 'Techpro Compsoft Pvt Ltd',
+    period: 'May 2024 – July 2024',
+    responsibilities: [
+      'Developed and deployed a scalable Manufacturing ERP system, including a Material Management Module (MMS), improving resource efficiency by 25%.',
+      'Automated cloud deployment processes, reducing deployment time by 30% and enhancing ERP scalability.',
+    ],
+    tools: ['Java', 'C++', '.NET', 'Azure'],
   },
 ];
 
@@ -60,7 +75,7 @@ const EducationSection = () => {
               <div className="flex items-start justify-between">
                 <span
                   className="font-black text-[#D7E2EA] leading-none"
-                  style={{ fontSize: 'clamp(2rem, 6vw, 5rem)' }}
+                  style={{ fontSize: 'clamp(1.8rem, 5vw, 3.5rem)' }}
                 >
                   {edu.score}
                 </span>
@@ -94,52 +109,54 @@ const EducationSection = () => {
         </h2>
       </FadeIn>
 
-      {/* Experience Card */}
-      {EXPERIENCE.map((exp, i) => (
-        <FadeIn key={i} delay={0.1} y={30}>
-          <div className="mx-auto max-w-5xl rounded-[32px] sm:rounded-[40px] border-2 border-[#D7E2EA]/20 bg-[#141418] p-6 sm:p-8 md:p-10 hover:border-[#D7E2EA]/40 transition-all duration-300">
-            {/* Role + Company */}
-            <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4 mb-8">
-              <div className="flex flex-col gap-1">
-                <h3
-                  className="font-medium uppercase text-[#D7E2EA]"
-                  style={{ fontSize: 'clamp(1.1rem, 2.5vw, 2rem)' }}
-                >
-                  {exp.role}
-                </h3>
-                <p className="text-sm text-[#D7E2EA]/60 uppercase tracking-wider">{exp.company}</p>
-              </div>
-              <span className="shrink-0 rounded-full border border-[#D7E2EA]/20 px-4 py-2 text-xs uppercase tracking-widest text-[#D7E2EA]/60 self-start">
-                {exp.period}
-              </span>
-            </div>
-
-            {/* Tools */}
-            <div className="flex flex-wrap gap-2 mb-8">
-              {exp.tools.map((tool) => (
-                <span
-                  key={tool}
-                  className="rounded-full border border-[#D7E2EA]/15 bg-[#D7E2EA]/[0.03] px-3 py-1 text-sm text-[#D7E2EA]/80 hover:border-[#D7E2EA]/40 hover:text-[#D7E2EA] transition-colors"
-                >
-                  {tool}
+      {/* Experience Cards */}
+      <div className="mx-auto max-w-5xl flex flex-col gap-8">
+        {EXPERIENCE.map((exp, i) => (
+          <FadeIn key={i} delay={0.1} y={30}>
+            <div className="rounded-[32px] sm:rounded-[40px] border-2 border-[#D7E2EA]/20 bg-[#141418] p-6 sm:p-8 md:p-10 hover:border-[#D7E2EA]/40 transition-all duration-300">
+              {/* Role + Company */}
+              <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4 mb-8">
+                <div className="flex flex-col gap-1">
+                  <h3
+                    className="font-medium uppercase text-[#D7E2EA]"
+                    style={{ fontSize: 'clamp(1.1rem, 2.5vw, 2rem)' }}
+                  >
+                    {exp.role}
+                  </h3>
+                  <p className="text-sm text-[#D7E2EA]/60 uppercase tracking-wider">{exp.company}</p>
+                </div>
+                <span className="shrink-0 rounded-full border border-[#D7E2EA]/20 px-4 py-2 text-xs uppercase tracking-widest text-[#D7E2EA]/60 self-start">
+                  {exp.period}
                 </span>
-              ))}
-            </div>
+              </div>
 
-            {/* Responsibilities */}
-            <ul className="flex flex-col gap-3">
-              {exp.responsibilities.map((resp, j) => (
-                <li key={j} className="flex items-start gap-3">
-                  <span className="mt-1.5 shrink-0 h-1.5 w-1.5 rounded-full bg-[#D7E2EA]/40" />
-                  <p className="text-[#D7E2EA]/60 font-light leading-relaxed" style={{ fontSize: 'clamp(0.8rem, 1.4vw, 1rem)' }}>
-                    {resp}
-                  </p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </FadeIn>
-      ))}
+              {/* Tools */}
+              <div className="flex flex-wrap gap-2 mb-8">
+                {exp.tools.map((tool) => (
+                  <span
+                    key={tool}
+                    className="rounded-full border border-[#D7E2EA]/15 bg-[#D7E2EA]/[0.03] px-3 py-1 text-sm text-[#D7E2EA]/80 hover:border-[#D7E2EA]/40 hover:text-[#D7E2EA] transition-colors"
+                  >
+                    {tool}
+                  </span>
+                ))}
+              </div>
+
+              {/* Responsibilities */}
+              <ul className="flex flex-col gap-3">
+                {exp.responsibilities.map((resp, j) => (
+                  <li key={j} className="flex items-start gap-3">
+                    <span className="mt-1.5 shrink-0 h-1.5 w-1.5 rounded-full bg-[#D7E2EA]/40" />
+                    <p className="text-[#D7E2EA]/60 font-light leading-relaxed" style={{ fontSize: 'clamp(0.8rem, 1.4vw, 1rem)' }}>
+                      {resp}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </FadeIn>
+        ))}
+      </div>
     </section>
   );
 };

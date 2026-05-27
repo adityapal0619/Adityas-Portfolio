@@ -4,33 +4,39 @@ import FadeIn from './FadeIn';
 const SERVICES = [
   {
     number: '01',
-    title: 'Data Analysis & Reporting',
+    title: 'AI-Driven Software Design',
     description:
-      'Analyzing raw data, drawing conclusions, and developing recommendations. Experienced in MS Excel for data gathering and SQL for data manipulation, loading, and extraction.',
+      'Designing scalable, AI-integrated systems in enterprise environments (D365 F&O). Optimizing software architecture for performance gains through smart data-flow patterns and modular design.',
   },
   {
     number: '02',
-    title: 'Data Governance',
+    title: 'Concurrent Systems & Automation',
     description:
-      'Understanding data governance frameworks, data ownership, data stewardship, data lifecycle management, and regulatory alignment — with hands-on Collibra training completed.',
+      'Building high-performance schedulers and task automation solutions in Go using goroutines for real-time resource allocation. Implementing exponential backoff, retry mechanisms, and alerting pipelines.',
   },
   {
     number: '03',
-    title: 'Data Quality Management',
+    title: 'Full-Stack Web Development',
     description:
-      'Identifying data quality issues such as duplicates, null values, inconsistencies, and format errors. Performing validation checks, data profiling, reconciliation, and data cleansing.',
+      'Developing modern, responsive web applications with Next.js, React, and Tailwind CSS. Building robust back-ends with Node.js and MongoDB, delivering rich user experiences across 100+ trip options and beyond.',
   },
   {
     number: '04',
-    title: 'Data Catalog Management',
+    title: 'Cloud & DevOps',
     description:
-      'Knowledge of metadata management, business glossary creation, data lineage concepts, and cataloguing enterprise data assets using tools like Collibra.',
+      'Deploying and managing cloud infrastructure on AWS and Google Cloud Platform. Automating deployment pipelines, reducing deployment time by 30%, and monitoring systems with Prometheus and Grafana.',
   },
   {
     number: '05',
-    title: 'Tableau Visualization',
+    title: 'Cybersecurity & SIEM',
     description:
-      'Developing appropriate visualizations using Tableau for business optimization decisions. Transforming master datasets into consolidated and meaningful dashboards stakeholders can act on.',
+      'Leveraging Azure Sentinel for real-time cyber-attack detection and response. Reducing mean time to detect incidents by 15% through automated threat identification workflows.',
+  },
+  {
+    number: '06',
+    title: 'ERP & Enterprise Systems',
+    description:
+      'Building and maintaining Manufacturing ERP systems including MMS modules. Improving resource efficiency by 25% and enhancing scalability through automated cloud deployments.',
   },
 ];
 

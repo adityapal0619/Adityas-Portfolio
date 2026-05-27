@@ -16,39 +16,48 @@ interface ProjectData {
 const PROJECTS: ProjectData[] = [
   {
     number: '01',
-    category: 'Internship · Data Gyan',
-    name: 'Data Management',
-    liveUrl: 'mailto:bhagabatabrahma0106@gmail.com',
-    col1Image1: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80',
-    col1Image2: 'https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&q=80',
-    col2Image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80',
+    category: 'Cybersecurity · Azure Sentinel',
+    name: 'Azure Sentinel Map for Real-Time Cyber Attack Detection',
+    liveUrl: 'https://github.com/adityyadd2004',
+    col1Image1: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80',
+    col1Image2: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80',
+    col2Image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&q=80',
   },
   {
     number: '02',
-    category: 'Analytics · SQL',
-    name: 'SQL Data Cleaning',
-    liveUrl: 'mailto:bhagabatabrahma0106@gmail.com',
-    col1Image1: 'https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800&q=80',
-    col1Image2: 'https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=800&q=80',
-    col2Image: 'https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=800&q=80',
+    category: 'Automation · Python · Selenium · Twilio',
+    name: 'WhatsApp Automation',
+    liveUrl: 'https://github.com/adityyadd2004',
+    col1Image1: 'https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=800&q=80',
+    col1Image2: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80',
+    col2Image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=80',
   },
   {
     number: '03',
-    category: 'Visualization · Tableau',
-    name: 'Business Insights',
-    liveUrl: 'mailto:bhagabatabrahma0106@gmail.com',
-    col1Image1: 'https://images.unsplash.com/photo-1543286386-713bdd548da4?w=800&q=80',
-    col1Image2: 'https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=800&q=80',
-    col2Image: 'https://images.unsplash.com/photo-1509228468518-180dd4864904?w=800&q=80',
+    category: 'Web · Next.js · React · Tailwind · MongoDB',
+    name: 'AnyTrip Travel Website',
+    liveUrl: 'https://github.com/adityyadd2004',
+    col1Image1: 'https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?w=800&q=80',
+    col1Image2: 'https://images.unsplash.com/photo-1488085061387-422e29b40080?w=800&q=80',
+    col2Image: 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80',
   },
   {
     number: '04',
-    category: 'Governance · Collibra',
-    name: 'Data Catalog',
-    liveUrl: 'mailto:bhagabatabrahma0106@gmail.com',
-    col1Image1: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80',
-    col1Image2: 'https://images.unsplash.com/photo-1527474305487-b87b222841cc?w=800&q=80',
-    col2Image: 'https://images.unsplash.com/photo-1580894908361-967195033215?w=800&q=80',
+    category: 'Web · HTML · CSS · ASP.NET · SQL Server',
+    name: 'Library Management System',
+    liveUrl: 'https://github.com/adityyadd2004',
+    col1Image1: 'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80',
+    col1Image2: 'https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800&q=80',
+    col2Image: 'https://images.unsplash.com/photo-1568667256549-094345857637?w=800&q=80',
+  },
+  {
+    number: '05',
+    category: 'Web · HTML · CSS · JavaScript · C#',
+    name: 'Responsive Pizza Website',
+    liveUrl: 'https://github.com/adityyadd2004',
+    col1Image1: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&q=80',
+    col1Image2: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80',
+    col2Image: 'https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=800&q=80',
   },
 ];
 
@@ -173,7 +182,7 @@ const ProjectsSection = () => {
           className="hero-heading text-center font-black uppercase tracking-tight leading-none mb-16 sm:mb-20 md:mb-28"
           style={{ fontSize: 'clamp(3rem, 12vw, 160px)' }}
         >
-          Project
+          Projects
         </h2>
       </FadeIn>
 
