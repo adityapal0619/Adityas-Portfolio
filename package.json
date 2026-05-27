@@ -1,7 +1,9 @@
 {
-  "name": "bhagabata-portfolio",
+  "name": "aditya-pal-portfolio",
+  "description": "Personal portfolio of Aditya Pal — Software Engineer",
+  "author": "Aditya Pal <adityyadd2004@gmail.com>",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
